@@ -1,0 +1,45 @@
+{
+    "script_repeat_count": 0,
+    "actions": [
+        {
+            "x": 896.1,
+            "y": 127.9,
+            "action_type": "left_click",
+            "min_delay": 1000,
+            "max_delay": 1000,
+            "cursor_back": false,
+            "repeat": 1,
+            "comment": "Action 1 from MurGaa"
+        },
+        {
+            "x": 808.2,
+            "y": 547.8,
+            "action_type": "left_click",
+            "min_delay": 1000,
+            "max_delay": 1000,
+            "cursor_back": false,
+            "repeat": 1,
+            "comment": "Action 2 from MurGaa"
+        },
+        {
+            "x": 905.4,
+            "y": 97.5,
+            "action_type": "left_click",
+            "min_delay": 2000,
+            "max_delay": 2000,
+            "cursor_back": false,
+            "repeat": 1,
+            "comment": "Action 3 from MurGaa"
+        },
+        {
+            "x": 852.6,
+            "y": 467.9,
+            "action_type": "left_click",
+            "min_delay": 1000,
+            "max_delay": 1000,
+            "cursor_back": false,
+            "repeat": 1,
+            "comment": "Action 4 from MurGaa"
+        }
+    ]
+}
